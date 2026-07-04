@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920553736439",
+    "project_id": "digitalnotes-9d60f",
+    "storage_bucket": "digitalnotes-9d60f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920553736439:android:85e45b680355e894852bf2",
+        "android_client_info": {
+          "package_name": "com.example.digitalnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0Bv7l2ZLtliCK66xLhODNiZS_PfvzRMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
